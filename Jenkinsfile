@@ -2,8 +2,8 @@ pipeline {
     agent any
 
     environment {
-        PROJECT_DIR = "/home/vijaya/devops-pipeline" 
-        IMAGE_NAME = "devops-pipeline-app"
+        PROJECT_DIR = "/home/vijaya27/devops-observability-pipeline" 
+        IMAGE_NAME = "devops-observability-pipeline"
         APP_PORT = "5000"
     }
 
