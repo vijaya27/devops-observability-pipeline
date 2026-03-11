@@ -1,0 +1,12 @@
+---
+- hosts: localhost
+  connection: local
+
+  tasks:
+    - name: Build Docker Image
+      command: docker build -t devops-pipeline-app .
+      args:
+        chdir: "/mnt/c/Users/Vijaya/Downloads/myproject/devops-observability-pipeline"
+
+    - name: Run Docker Container
+      command: docker run -d -p 5000:5000 devops-pipeline-app
